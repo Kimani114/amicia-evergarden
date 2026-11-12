@@ -1,6 +1,6 @@
 # Amicia Evergarden website
 
-The Amicia Evergarden store, moved off Shopify. It's a plain HTML/CSS site (no build step) hosted free on **GitHub Pages**, with checkout through **Stripe Payment Links**.
+The Amicia Evergarden store, moved off Shopify. It's the store's own Shopify theme, saved as plain HTML, CSS and JavaScript, so it looks and behaves exactly like the Shopify version. That includes the see-through header over the photos, the slide-out menu, search, the scrolling brand name, sliders and hotspots. It's hosted free on **GitHub Pages**, with checkout through **Stripe Payment Links**.
 
 Page addresses match the old Shopify ones (`/products/the-inzio-in-black`, `/pages/our-story`, `/policies/refund-policy`, …), so existing links and search results keep working.
 
@@ -10,17 +10,18 @@ Page addresses match the old Shopify ones (`/products/the-inzio-in-black`, `/pag
 |---|---|
 | `index.html` | Home page |
 | `collections/all.html` | Shop page (all products) |
-| `products/*.html` | One page per bag |
-| `pages/our-story.html`, `pages/contact.html`, `pages/faqs.html` | About, Contact, FAQ |
+| `products/the-inzio-in-black.html`, `products/the-inzio-in-red.html` | The two bags (Shopify kept the Griege bag's original "red" address) |
+| `pages/our-story.html`, `pages/contact.html`, `pages/faqs.html`, `pages/account.html` | About, Contact, FAQ, Account |
 | `policies/*.html` | Terms, Privacy, Shipping, Refund |
-| `thank-you.html` | Where Stripe sends customers after they pay |
-| `assets/js/config.js` | **Store settings: payment links, email, phone, socials** |
-| `assets/js/site.js` | Shared header, footer and menus |
-| `assets/css/style.css` | All styling (colors are at the top) |
-| `assets/img`, `assets/products`, `assets/video` | Photos and video |
+| `search.html`, `cart.html`, `thank-you.html`, `404.html` | Search results, cart, after-payment page, not-found page |
+| `assets/js/config.js` | **Store settings: payment links, email, form, account link, socials** |
+| `assets/js/store.js` | Sends Preorder to Stripe, handles the contact/newsletter forms and search results |
+| `assets/js/shim.js` | Stands in for Shopify so the theme's own scripts keep working |
+| `assets/theme/` | The Shopify theme's CSS and JavaScript, unchanged |
+| `assets/files/`, `assets/fonts/`, `assets/video/` | Photos, fonts, lookbook video |
 | `shopify-export/` | Raw product data exported from Shopify, for your records |
 
-To change wording, edit the HTML file for that page. To change the menu or footer, edit `assets/js/site.js`.
+To change wording on a page, edit that page's HTML file. The header and footer are repeated in every page, so a menu change needs making in each file. Ask Claude to do it across all pages at once.
 
 ## 1. Turn on checkout (Stripe Payment Links)
 
@@ -28,10 +29,10 @@ To change wording, edit the HTML file for that page. To change the menu or foote
 2. **Product catalog → Add product**: create "The Inzio In Black" and "The Inzio In Griege", $650.00, one-time.
 3. **Payment Links → New** for each product:
    - Turn on **Collect customers' addresses → Shipping**, choosing the countries you ship to.
-   - Optional: **Let customers adjust quantity**.
+   - Turn on **Let customers adjust quantity**. Payment Links can't receive the quantity picked on the product page, so customers set it again on the Stripe page.
    - Optional: add a shipping rate.
    - **After payment → Don't show confirmation page → redirect to** `https://YOUR-DOMAIN/thank-you`
-4. Paste each `https://buy.stripe.com/...` link into `assets/js/config.js` under `stripeLinks`.
+4. Paste each `https://buy.stripe.com/...` link into `assets/js/config.js` under `stripeLinks` (Griege goes under `the-inzio-in-red`).
 
 Until a link is added, the **Preorder Now** button opens an email to the store instead, so nothing breaks.
 
@@ -41,20 +42,24 @@ Orders, receipts, refunds and payouts are all managed in the Stripe dashboard.
 
 GitHub Pages can't send email by itself. Create a free form at formspree.io and paste its endpoint into `formEndpoint` in `assets/js/config.js`. Until then, both forms open the visitor's email app, addressed to the store email.
 
-## 3. Social links
+## 3. Account page (optional)
 
-Add your Instagram and TikTok URLs in `assets/js/config.js`. Their icons appear in the footer once they're set.
+The header's account icon and the menu's "Log in" open `pages/account.html`. To let customers see their past orders there, turn on Stripe's customer portal (**Settings → Billing → Customer portal**), copy its login link, and paste it into `accountUrl` in `assets/js/config.js`.
 
-## 4. Publish on GitHub Pages
+## 4. Social links
+
+Add your Instagram and TikTok URLs in `assets/js/config.js`. The footer icons are already there (as on Shopify) and start linking once they're set.
+
+## 5. Publish on GitHub Pages
 
 Repo **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**.
 The site goes live at `https://<username>.github.io/<repo>/` within a minute or two.
 
-## 5. Point your domain here
+## 6. Point your domain here
 
 Your domain is registered outside Shopify, so it stays where it is. Only its DNS records change.
 
-**Before you switch:** set up Stripe (step 1) so customers can still buy. Keep Shopify open until the new site is live on your domain.
+**Before you switch:** set up Stripe (section 1) so customers can still buy. Keep Shopify open until the new site is live on your domain.
 
 1. **GitHub:** Settings → Pages → Custom domain → enter `yourdomain.com` → Save. This adds a `CNAME` file to the repo.
 2. **At your registrar's DNS settings** (GoDaddy, Namecheap, etc.):

@@ -27,10 +27,14 @@ window.SITE = {
 
   stripeLinks: {
     "the-inzio-in-black": "",   // e.g. "https://buy.stripe.com/abc123"
-    "the-inzio-in-griege": ""
+    "the-inzio-in-red": ""      // The Inzio In Griege (Shopify kept its old "red" address)
   },
 
   formEndpoint: "",             // e.g. "https://formspree.io/f/abcd1234"
+
+  // Optional: Stripe customer portal login link, so customers can see past
+  // orders from the Account page (Stripe: Settings > Billing > Customer portal).
+  accountUrl: "",               // e.g. "https://billing.stripe.com/p/login/abc123"
 
   social: {
     instagram: "",              // e.g. "https://instagram.com/amiciaevergarden"
