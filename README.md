@@ -1,1 +1,71 @@
-# amicia-evergarden
+# Amicia Evergarden website
+
+The Amicia Evergarden store, moved off Shopify. It's a plain HTML/CSS site (no build step) hosted free on **GitHub Pages**, with checkout through **Stripe Payment Links**.
+
+Page addresses match the old Shopify ones (`/products/the-inzio-in-black`, `/pages/our-story`, `/policies/refund-policy`, …), so existing links and search results keep working.
+
+## What's where
+
+| Path | What it is |
+|---|---|
+| `index.html` | Home page |
+| `collections/all.html` | Shop page (all products) |
+| `products/*.html` | One page per bag |
+| `pages/our-story.html`, `pages/contact.html`, `pages/faqs.html` | About, Contact, FAQ |
+| `policies/*.html` | Terms, Privacy, Shipping, Refund |
+| `thank-you.html` | Where Stripe sends customers after they pay |
+| `assets/js/config.js` | **Store settings: payment links, email, phone, socials** |
+| `assets/js/site.js` | Shared header, footer and menus |
+| `assets/css/style.css` | All styling (colors are at the top) |
+| `assets/img`, `assets/products`, `assets/video` | Photos and video |
+| `shopify-export/` | Raw product data exported from Shopify, for your records |
+
+To change wording, edit the HTML file for that page. To change the menu or footer, edit `assets/js/site.js`.
+
+## 1. Turn on checkout (Stripe Payment Links)
+
+1. Sign up at stripe.com and finish account activation (bank details for payouts).
+2. **Product catalog → Add product**: create "The Inzio In Black" and "The Inzio In Griege", $650.00, one-time.
+3. **Payment Links → New** for each product:
+   - Turn on **Collect customers' addresses → Shipping**, choosing the countries you ship to.
+   - Optional: **Let customers adjust quantity**.
+   - Optional: add a shipping rate.
+   - **After payment → Don't show confirmation page → redirect to** `https://YOUR-DOMAIN/thank-you`
+4. Paste each `https://buy.stripe.com/...` link into `assets/js/config.js` under `stripeLinks`.
+
+Until a link is added, the **Preorder Now** button opens an email to the store instead, so nothing breaks.
+
+Orders, receipts, refunds and payouts are all managed in the Stripe dashboard.
+
+## 2. Contact form and newsletter (optional)
+
+GitHub Pages can't send email by itself. Create a free form at formspree.io and paste its endpoint into `formEndpoint` in `assets/js/config.js`. Until then, both forms open the visitor's email app, addressed to the store email.
+
+## 3. Social links
+
+Add your Instagram and TikTok URLs in `assets/js/config.js`. Their icons appear in the footer once they're set.
+
+## 4. Publish on GitHub Pages
+
+Repo **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**.
+The site goes live at `https://<username>.github.io/<repo>/` within a minute or two.
+
+## 5. Point your domain here
+
+Your domain is registered outside Shopify, so it stays where it is. Only its DNS records change.
+
+**Before you switch:** set up Stripe (step 1) so customers can still buy. Keep Shopify open until the new site is live on your domain.
+
+1. **GitHub:** Settings → Pages → Custom domain → enter `yourdomain.com` → Save. This adds a `CNAME` file to the repo.
+2. **At your registrar's DNS settings** (GoDaddy, Namecheap, etc.):
+   - Delete the old Shopify records: the `A` record `@ → 23.227.38.65` and the `CNAME` record `www → shops.myshopify.com`.
+   - Add four `A` records for host `@`:
+     `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - Optional, for IPv6: four `AAAA` records for host `@`:
+     `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
+   - Add a `CNAME` record: host `www` → `<username>.github.io`
+3. **Shopify:** Settings → Domains → remove the domain, so Shopify stops claiming it.
+4. Wait for DNS to update (usually under an hour, up to 24 hours). Then in GitHub Pages settings tick **Enforce HTTPS**.
+5. Once everything works, cancel the Shopify plan (Settings → Plan → Deactivate store).
+
+Recommended: verify the domain in GitHub (profile **Settings → Pages → Add a domain**) so nobody else can claim it for their Pages site.

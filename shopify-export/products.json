@@ -1,0 +1,257 @@
+{
+  "products": [
+    {
+      "id": 10168467095864,
+      "title": "The Inzio In Black",
+      "handle": "the-inzio-in-black",
+      "body_html": "<p>It features a thick leather handle for shoulder carrying and a fully lined interior in beige suede, with a central magnetic pocket. The custom DuoLock™️ closure is made of stainless steel with a gold PVD finish. It is compatible with A4 format and 13-inch laptops. Handmade in Italy.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Smooth nappa <strong>cowhide </strong>leather</li>\n<li>Textile lining</li>\n<li>Gold color <strong>hardware</strong>\n</li>\n<li>AE logo</li>\n<li>2 <strong>Compartments </strong>\n</li>\n<li>Zipped central pocket</li>\n<li>Front Inside flat <strong>pocket</strong>\n</li>\n<li>Double Handle</li>\n<li>4 protective studs at the <strong>bottom </strong>of the bag</li>\n<li>Key bell tag</li>\n<li>Strap is <strong>removable </strong>and adjustable<br>\n</li>\n<li>Strap drops:18.5 inches</li>\n<li>Strap max drop: 20.5<br>\n</li>\n<li>Bag size: Height- <strong>7.9,</strong> Length- <strong>11,</strong> and width- <strong>4.5 inches.</strong>\n</li>\n</ul>",
+      "published_at": "2025-09-02T16:07:04-04:00",
+      "created_at": "2025-09-02T16:07:01-04:00",
+      "updated_at": "2026-11-12T11:28:35-05:00",
+      "vendor": "My Store",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 51066636534072,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "650.00",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 10168467095864,
+          "created_at": "2025-09-02T16:07:01-04:00",
+          "updated_at": "2026-11-12T11:28:35-05:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 54536541667640,
+          "created_at": "2025-10-10T13:51:25-04:00",
+          "position": 1,
+          "updated_at": "2025-10-10T13:52:04-04:00",
+          "product_id": 10168467095864,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0960/0607/8776/files/Woman_Bag_Black1-3.jpg?v=1760118724",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 54536541012280,
+          "created_at": "2025-10-10T13:51:24-04:00",
+          "position": 2,
+          "updated_at": "2025-10-10T13:52:04-04:00",
+          "product_id": 10168467095864,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0960/0607/8776/files/Woman_Bag_Black2-2.jpg?v=1760118724",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 54536541700408,
+          "created_at": "2025-10-10T13:51:25-04:00",
+          "position": 3,
+          "updated_at": "2025-10-10T13:52:04-04:00",
+          "product_id": 10168467095864,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0960/0607/8776/files/Woman_Bag_Black3-2.jpg?v=1760118724",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 53701525406008,
+          "created_at": "2025-09-05T13:44:51-04:00",
+          "position": 4,
+          "updated_at": "2025-10-10T13:52:04-04:00",
+          "product_id": 10168467095864,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0960/0607/8776/files/Rectangle27.png?v=1760118724",
+          "width": 691,
+          "height": 691
+        },
+        {
+          "id": 54602860986680,
+          "created_at": "2025-10-13T16:54:03-04:00",
+          "position": 5,
+          "updated_at": "2025-10-13T16:54:04-04:00",
+          "product_id": 10168467095864,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0960/0607/8776/files/reb.png?v=1760388844",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "id": 54602861084984,
+          "created_at": "2025-10-13T16:54:03-04:00",
+          "position": 6,
+          "updated_at": "2025-10-13T16:54:04-04:00",
+          "product_id": 10168467095864,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0960/0607/8776/files/rg.png?v=1760388844",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "id": 54602861117752,
+          "created_at": "2025-10-13T16:54:03-04:00",
+          "position": 7,
+          "updated_at": "2025-10-13T16:54:05-04:00",
+          "product_id": 10168467095864,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0960/0607/8776/files/rsegb.png?v=1760388845",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "id": 54602861019448,
+          "created_at": "2025-10-13T16:54:03-04:00",
+          "position": 8,
+          "updated_at": "2025-10-13T16:54:04-04:00",
+          "product_id": 10168467095864,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0960/0607/8776/files/thb.png?v=1760388844",
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10168466866488,
+      "title": "The Inzio In Griege",
+      "handle": "the-inzio-in-red",
+      "body_html": "<p>It features a thick leather handle for shoulder carrying and a fully lined interior in beige suede, with a central magnetic pocket. The custom DuoLock™️ closure is made of stainless steel with a gold PVD finish. It is compatible with A4 format and 13-inch laptops. Handmade in Italy.</p>\n<p><strong>Features</strong></p>\n<ul>\n<li>Smooth nappa <strong>cowhide </strong>leather</li>\n<li>Textile lining</li>\n<li>Gold color <strong>hardware</strong>\n</li>\n<li>AE logo</li>\n<li>2 <strong>Compartments </strong>\n</li>\n<li>Zipped central pocket</li>\n<li>Front Inside flat <strong>pocket</strong>\n</li>\n<li>Double Handle</li>\n<li>4 protective studs at the <strong>bottom </strong>of the bag</li>\n<li>Key bell tag</li>\n<li>Strap is <strong>removable </strong>and adjustable<br>\n</li>\n<li>Strap drops:18.5 inches</li>\n<li>Strap max drop: 20.5<br>\n</li>\n<li>Bag size: Height- <strong>7.9,</strong> Length- <strong>11,</strong> and width- <strong>4.5 inches.</strong><br>\n</li>\n</ul>",
+      "published_at": "2025-09-02T16:06:14-04:00",
+      "created_at": "2025-09-02T16:06:11-04:00",
+      "updated_at": "2026-11-12T11:28:35-05:00",
+      "vendor": "My Store",
+      "product_type": "",
+      "tags": [],
+      "variants": [
+        {
+          "id": 51066635747640,
+          "title": "Default Title",
+          "option1": "Default Title",
+          "option2": null,
+          "option3": null,
+          "sku": null,
+          "requires_shipping": true,
+          "taxable": true,
+          "featured_image": null,
+          "available": true,
+          "price": "650.00",
+          "grams": 0,
+          "compare_at_price": null,
+          "position": 1,
+          "product_id": 10168466866488,
+          "created_at": "2025-09-02T16:06:11-04:00",
+          "updated_at": "2026-11-12T11:28:35-05:00"
+        }
+      ],
+      "images": [
+        {
+          "id": 54536664318264,
+          "created_at": "2025-10-10T14:00:05-04:00",
+          "position": 1,
+          "updated_at": "2025-10-10T14:00:06-04:00",
+          "product_id": 10168466866488,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0960/0607/8776/files/Woman_Bag_greige1-4_copy_1.jpg?v=1760119206",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 54536664351032,
+          "created_at": "2025-10-10T14:00:05-04:00",
+          "position": 2,
+          "updated_at": "2025-10-10T14:00:07-04:00",
+          "product_id": 10168466866488,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0960/0607/8776/files/IMG_8883_copy.jpg?v=1760119207",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 54536404730168,
+          "created_at": "2025-10-10T13:44:31-04:00",
+          "position": 3,
+          "updated_at": "2025-10-10T17:16:30-04:00",
+          "product_id": 10168466866488,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0960/0607/8776/files/file_00000000267c61f88fc06e4ce5aa638a.png?v=1760130990",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "id": 54536670183736,
+          "created_at": "2025-10-10T14:00:28-04:00",
+          "position": 4,
+          "updated_at": "2025-10-10T14:00:30-04:00",
+          "product_id": 10168466866488,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0960/0607/8776/files/Woman_Bag_greige1-4_copy_1_e6852afc-fbfe-4a76-ae0a-6f59bcd6c824.jpg?v=1760119230",
+          "width": 2000,
+          "height": 2000
+        },
+        {
+          "id": 54602824352056,
+          "created_at": "2025-10-13T16:49:38-04:00",
+          "position": 5,
+          "updated_at": "2025-10-13T16:49:40-04:00",
+          "product_id": 10168466866488,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0960/0607/8776/files/qetrfv.png?v=1760388580",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "id": 54602824384824,
+          "created_at": "2025-10-13T16:49:38-04:00",
+          "position": 6,
+          "updated_at": "2025-10-13T16:49:40-04:00",
+          "product_id": 10168466866488,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0960/0607/8776/files/fdvbk.png?v=1760388580",
+          "width": 480,
+          "height": 480
+        },
+        {
+          "id": 54602824515896,
+          "created_at": "2025-10-13T16:49:39-04:00",
+          "position": 7,
+          "updated_at": "2025-10-13T16:49:41-04:00",
+          "product_id": 10168466866488,
+          "variant_ids": [],
+          "src": "https://cdn.shopify.com/s/files/1/0960/0607/8776/files/esrhb.png?v=1760388581",
+          "width": 480,
+          "height": 480
+        }
+      ],
+      "options": [
+        {
+          "name": "Title",
+          "position": 1,
+          "values": [
+            "Default Title"
+          ]
+        }
+      ]
+    }
+  ]
+}
