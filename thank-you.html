@@ -618,58 +618,54 @@
 <main class="content-for-layout focus-none" id="MainContent" role="main" tabindex="-1">
 <section class="shopify-section section ty">
 <style>
-.ty{--ty-navy:12,40,65;--ty-accent:119,202,218}
+/* Follows the Amicia Evergarden Brand Standards (Aug 2023): flat design, brand palette, type hierarchy */
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:400;font-display:swap;src:url("assets/fonts/playfair-display-italic-latin.woff2") format("woff2")}
+.ty{--oxford:#0C2841;--middle:#77CADA;--navy-black:#0F1128}
 .ty__wrap{max-width:120rem;margin:0 auto;padding:6rem 2rem 7rem;display:grid;gap:4rem;align-items:center}
 @media screen and (min-width:990px){.ty__wrap{grid-template-columns:minmax(0,46rem) minmax(0,1fr);gap:8rem;padding:9rem 5rem 10rem}}
 .ty__media{position:relative;margin:0}
-.ty__media img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:2rem;box-shadow:0 2rem 4rem rgba(0,0,0,.18)}
-@media screen and (max-width:989px){.ty__media{max-width:44rem;margin:0 auto;width:100%}.ty__media img{aspect-ratio:1/1}}
-.ty__badge{position:absolute;left:2rem;bottom:2rem;display:flex;align-items:center;gap:1rem;padding:1.1rem 1.8rem;border-radius:10rem;background:rgba(0,0,0,.28);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);color:#fff;font-size:1.4rem;letter-spacing:.06rem}
-.ty__badge svg{width:2rem;height:2rem;flex:none}
-.ty__eyebrow{margin:0 0 1.2rem;font-size:1.3rem;letter-spacing:.3rem;text-transform:uppercase;color:rgba(var(--ty-navy),.7)}
-.ty__title{margin:0;font-size:clamp(4rem,6vw,6rem);line-height:1.05;color:rgb(var(--ty-navy))}
-.ty__script{margin:.4rem 0 2.4rem;font-size:clamp(3.4rem,4.4vw,4.6rem);line-height:1;color:rgb(var(--ty-navy))}
+.ty__media img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center 20%;border-radius:2rem}
+@media screen and (max-width:989px){.ty__media{max-width:44rem;margin:0 auto;width:100%}.ty__media img{aspect-ratio:4/5}}
+.ty__badge{position:absolute;left:2rem;bottom:2rem;display:flex;align-items:center;gap:1rem;padding:1.1rem 1.8rem;border-radius:10rem;background:var(--oxford);color:#fff;font-family:Montserrat,sans-serif;font-weight:500;font-size:1.1rem;letter-spacing:.2em;text-transform:uppercase}
+.ty__badge svg{width:1.8rem;height:1.8rem;flex:none;color:var(--middle)}
+.ty__eyebrow{margin:0;font-family:Montserrat,sans-serif;font-weight:500;font-size:1.3rem;letter-spacing:.2em;text-transform:uppercase;color:var(--oxford)}
+.ty__title{margin:.6rem 0 0;font-family:"Qwitcher Grypen",cursive;font-weight:400;font-size:clamp(7rem,9vw,10rem);line-height:.9;letter-spacing:0;color:var(--oxford)}
+.ty__sub{margin:1rem 0 2.4rem;font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(2rem,2.2vw,2.4rem);letter-spacing:.1em;line-height:1.35;color:var(--oxford)}
 .ty__lead{margin:0 0 3.6rem;max-width:56rem;font-size:1.7rem;line-height:1.7}
-.ty__steps{list-style:none;margin:0 0 4rem;padding:0;display:grid;gap:2.4rem;max-width:56rem}
-.ty__step{display:grid;grid-template-columns:4.4rem 1fr;gap:1.6rem;align-items:start}
-.ty__num{width:4.4rem;height:4.4rem;border-radius:50%;display:grid;place-items:center;border:.1rem solid rgb(var(--ty-navy));color:rgb(var(--ty-navy));font-family:Montserrat,sans-serif;font-size:1.5rem}
-.ty__step h3{margin:.2rem 0 .4rem;font-size:1.7rem;color:rgb(var(--ty-navy))}
+.ty__steps{list-style:none;margin:0 0 4rem;padding:0;display:grid;gap:2.6rem;max-width:56rem}
+.ty__step{display:grid;grid-template-columns:4.4rem 1fr;gap:1.8rem;align-items:start}
+.ty__num{width:4.4rem;height:4.4rem;border-radius:50%;display:grid;place-items:center;background:var(--oxford);color:#fff;font-family:"Playfair Display",serif;font-style:italic;font-size:1.9rem;line-height:1}
+.ty__step h3{margin:.3rem 0 .6rem;font-family:Montserrat,sans-serif;font-weight:500;font-size:1.3rem;letter-spacing:.1em;text-transform:uppercase;color:var(--oxford)}
 .ty__step p{margin:0;font-size:1.5rem;line-height:1.6}
 .ty__actions{display:flex;flex-wrap:wrap;gap:1.4rem;margin-bottom:3.6rem}
 .ty__actions .button{min-width:20rem}
 @media screen and (max-width:749px){.ty__actions .button{flex:1 1 100%}}
-.ty__help{margin:0;padding-top:2.4rem;border-top:.1rem solid rgba(var(--ty-navy),.15);max-width:56rem;font-size:1.5rem;line-height:1.7}
-.ty__help a{color:rgb(var(--ty-navy));text-underline-offset:.3rem}
-.ty__in{opacity:0;transform:translateY(2rem);animation:ty-in .8s cubic-bezier(.2,.7,.2,1) forwards}
-.ty__in--2{animation-delay:.12s}.ty__in--3{animation-delay:.24s}
-@keyframes ty-in{to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){.ty__in{opacity:1;transform:none;animation:none}}
+.ty__help{margin:0;padding-top:2.4rem;border-top:.1rem solid #C5AD9C;max-width:56rem;font-size:1.5rem;line-height:1.7}
+.ty__help a{color:var(--oxford);text-underline-offset:.3rem}
+.ty__sign{margin:2.4rem 0 0;font-family:"Playfair Display",serif;font-style:italic;font-size:1.8rem;letter-spacing:.1em;color:var(--oxford)}
 </style>
 <div class="color-scheme-7b5b9841-6748-4036-bb22-16981fc5a5dd gradient">
 <div class="ty__wrap">
-<figure class="ty__media ty__in">
-<img src="assets/files/jfhfhfh.webp" alt="Model smiling with The Inzio In Griege" width="468" height="579">
-<figcaption class="ty__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.3 3 3 6-6.3"/></svg>Order confirmed</figcaption>
+<figure class="ty__media">
+<img src="assets/files/Rectangle_48_1.webp" alt="Model seated with The Inzio In Black" width="558" height="744">
+<figcaption class="ty__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.3 3 3 6-6.3"/></svg>Order confirmed</figcaption>
 </figure>
 <div class="ty__content">
-<div class="ty__in ty__in--2">
-<p class="ty__eyebrow Urbanist">Amicia Evergarden</p>
-<h1 class="ty__title monstrate-heading">Thank you</h1>
-<p class="ty__script Qwitcher-Grypen">Your Inzio is reserved for you</p>
-<p class="ty__lead">Your preorder is confirmed. We’re so glad you chose Amicia Evergarden, and we can’t wait for you to carry your new Inzio.</p>
-</div>
-<div class="ty__in ty__in--3">
+<p class="ty__eyebrow">Amicia Evergarden</p>
+<h1 class="ty__title">Thank you</h1>
+<p class="ty__sub">Your Inzio Is Reserved for You</p>
+<p class="ty__lead">Your preorder is confirmed. Thank you for choosing Amicia Evergarden. Your bag is now set aside, and we look forward to it being with you.</p>
 <ol class="ty__steps">
-<li class="ty__step"><span class="ty__num">1</span><div><h3 class="monstrate-heading">Check your inbox</h3><p>Your receipt and order details are on their way by email. If you don’t see them in a few minutes, check your spam folder.</p></div></li>
-<li class="ty__step"><span class="ty__num">2</span><div><h3 class="monstrate-heading">We prepare your bag</h3><p>Your Inzio is set aside for you, then carefully inspected and packed in time for the ship date shown on the product page.</p></div></li>
-<li class="ty__step"><span class="ty__num">3</span><div><h3 class="monstrate-heading">On its way to you</h3><p>We’ll email your tracking number the moment it ships. Delivery usually takes 5–10 business days.</p></div></li>
+<li class="ty__step"><span class="ty__num">1</span><div><h3>Check your inbox</h3><p>Your receipt and order details are on their way by email. If you don’t see them in a few minutes, please check your spam folder.</p></div></li>
+<li class="ty__step"><span class="ty__num">2</span><div><h3>We prepare your bag</h3><p>Each Inzio is carefully inspected and packed by hand in time for the ship date shown on the product page.</p></div></li>
+<li class="ty__step"><span class="ty__num">3</span><div><h3>On its way to you</h3><p>We’ll email your tracking number as soon as it ships. Delivery usually takes 5–10 business days.</p></div></li>
 </ol>
 <div class="ty__actions">
 <a class="button" href="collections/all.html">Continue shopping</a>
 <a class="button button--secondary" href="pages/our-story.html">Our story</a>
 </div>
 <p class="ty__help">Questions about your order? Email <a href="mailto:amiciaevergarden@outlook.com">amiciaevergarden@outlook.com</a> or call <a href="tel:+18622624602">862.262.4602</a>.</p>
-</div>
+<p class="ty__sign">naturally beautiful.</p>
 </div>
 </div>
 </div>
