@@ -8,7 +8,7 @@
  *     ($650.00, one-time).
  *  2. Go to Payment Links > + New, pick the product, and under
  *     "After payment" choose "Don't show confirmation page" and redirect to
- *     https://YOUR-DOMAIN/thank-you
+ *     https://amiciaevergarden.com/thank-you
  *     Turn on "Collect customers' addresses" (shipping) and
  *     "Allow customers to adjust quantity".
  *  3. Paste each link (https://buy.stripe.com/...) below.

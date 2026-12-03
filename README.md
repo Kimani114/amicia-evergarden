@@ -31,7 +31,7 @@ To change wording on a page, edit that page's HTML file. The header and footer a
    - Turn on **Collect customers' addresses → Shipping**, choosing the countries you ship to.
    - Turn on **Let customers adjust quantity**. Payment Links can't receive the quantity picked on the product page, so customers set it again on the Stripe page.
    - Optional: add a shipping rate.
-   - **After payment → Don't show confirmation page → redirect to** `https://YOUR-DOMAIN/thank-you`
+   - **After payment → Don't show confirmation page → redirect to** `https://amiciaevergarden.com/thank-you`
 4. Paste each `https://buy.stripe.com/...` link into `assets/js/config.js` under `stripeLinks` (Griege goes under `the-inzio-in-red`).
 
 Until a link is added, the **Preorder Now** button opens an email to the store instead, so nothing breaks.
@@ -53,7 +53,7 @@ Add your Instagram and TikTok URLs in `assets/js/config.js`. The footer icons ar
 ## 5. Publish on GitHub Pages
 
 Repo **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**.
-The site goes live at `https://<username>.github.io/<repo>/` within a minute or two.
+The site goes live at `https://kimani114.github.io/amicia-evergarden/` (now redirects to https://amiciaevergarden.com) within a minute or two.
 
 ## 6. Point your domain here
 
@@ -61,14 +61,14 @@ Your domain is registered outside Shopify, so it stays where it is. Only its DNS
 
 **Before you switch:** set up Stripe (section 1) so customers can still buy. Keep Shopify open until the new site is live on your domain.
 
-1. **GitHub:** Settings → Pages → Custom domain → enter `yourdomain.com` → Save. This adds a `CNAME` file to the repo.
+1. **GitHub:** Settings → Pages → Custom domain → enter `amiciaevergarden.com` → Save. This adds a `CNAME` file to the repo.
 2. **At your registrar's DNS settings** (GoDaddy, Namecheap, etc.):
    - Delete the old Shopify records: the `A` record `@ → 23.227.38.65` and the `CNAME` record `www → shops.myshopify.com`.
    - Add four `A` records for host `@`:
      `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - Optional, for IPv6: four `AAAA` records for host `@`:
      `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
-   - Add a `CNAME` record: host `www` → `<username>.github.io`
+   - Add a `CNAME` record: host `www` → `kimani114.github.io`
 3. **Shopify:** Settings → Domains → remove the domain, so Shopify stops claiming it.
 4. Wait for DNS to update (usually under an hour, up to 24 hours). Then in GitHub Pages settings tick **Enforce HTTPS**.
 5. Once everything works, cancel the Shopify plan (Settings → Plan → Deactivate store).
