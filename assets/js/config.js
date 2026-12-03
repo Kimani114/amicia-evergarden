@@ -27,7 +27,7 @@ window.SITE = {
 
   stripeLinks: {
     "the-inzio-in-black": "https://buy.stripe.com/14AdR9dmH4Ll43k6k26g807",
-    "the-inzio-in-red": "https://buy.stripe.com/4gM00jgyT3HharIeQy6g808"   // The Inzio In Griege (Shopify kept its old "red" address)
+    "the-inzio-in-red": "https://buy.stripe.com/4gM00jgyT3HharIeQy6g808"   // The Inizio In Griege (Shopify kept its old "red" address)
   },
 
   formEndpoint: "",             // e.g. "https://formspree.io/f/abcd1234"

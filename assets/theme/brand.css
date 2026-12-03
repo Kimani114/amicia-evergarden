@@ -1,0 +1,12 @@
+/*
+ * Amicia Evergarden Brand Standards (Aug 2023) overrides, loaded last on every page.
+ * Body text: Lato (Typographic Hierarchy, "Lato (body text)").
+ */
+@font-face{font-family:"Lato";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/lato-400-latin.woff2") format("woff2")}
+@font-face{font-family:"Lato";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/lato-400i-latin.woff2") format("woff2")}
+@font-face{font-family:"Lato";font-style:normal;font-weight:700;font-display:swap;src:url("../fonts/lato-700-latin.woff2") format("woff2")}
+@font-face{font-family:"Lato";font-style:italic;font-weight:700;font-display:swap;src:url("../fonts/lato-700i-latin.woff2") format("woff2")}
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:400;font-display:swap;src:url("../fonts/playfair-display-italic-latin.woff2") format("woff2")}
+
+:root:root{--font-body-family:"Lato",sans-serif}
+.Urbanist{font-family:"Lato",sans-serif}

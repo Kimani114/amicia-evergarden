@@ -16,10 +16,10 @@
   /* Search index: products and pages the search box can find */
   var INDEX = {
     products: [
-      { title: "The Inzio In Griege", url: "products/the-inzio-in-red.html", img: "assets/files/Woman_Bag_greige1-4_copy_1.webp",
-        text: "inzio griege grey beige leather handbag bag nappa cowhide preorder" },
-      { title: "The Inzio In Black", url: "products/the-inzio-in-black.html", img: "assets/files/Woman_Bag_Black1-3.webp",
-        text: "inzio black leather handbag bag nappa cowhide preorder" }
+      { title: "The Inizio In Griege", url: "products/the-inzio-in-red.html", img: "assets/files/Woman_Bag_greige1-4_copy_1.webp",
+        text: "inizio inzio griege grey beige leather handbag bag nappa cowhide preorder" },
+      { title: "The Inizio In Black", url: "products/the-inzio-in-black.html", img: "assets/files/Woman_Bag_Black1-3.webp",
+        text: "inizio inzio black leather handbag bag nappa cowhide preorder" }
     ],
     pages: [
       { title: "About Us", url: "pages/our-story.html", text: "about our story amicia evergarden brand mission quality" },

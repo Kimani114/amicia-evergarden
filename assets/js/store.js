@@ -8,8 +8,8 @@
 
   /* Shopify variant id -> product handle (from the Shopify export) */
   var VARIANTS = {
-    "51066636534072": { handle: "the-inzio-in-black", title: "The Inzio In Black" },
-    "51066635747640": { handle: "the-inzio-in-red", title: "The Inzio In Griege" }
+    "51066636534072": { handle: "the-inzio-in-black", title: "The Inizio In Black" },
+    "51066635747640": { handle: "the-inzio-in-red", title: "The Inizio In Griege" }
   };
 
   function preorder(form) {
@@ -22,8 +22,8 @@
     }
     var qtyInput = document.querySelector('input[name="quantity"]');
     var qty = qtyInput ? qtyInput.value : 1;
-    location.href = "mailto:" + S.email + "?subject=" + encodeURIComponent("Preorder: " + (v.title || "Inzio bag")) +
-      "&body=" + encodeURIComponent("Hi, I'd like to preorder " + (v.title || "an Inzio bag") + ".\n\nQuantity: " + qty + "\nName:\nShipping address:\n");
+    location.href = "mailto:" + S.email + "?subject=" + encodeURIComponent("Preorder: " + (v.title || "Inizio bag")) +
+      "&body=" + encodeURIComponent("Hi, I'd like to preorder " + (v.title || "an Inizio bag") + ".\n\nQuantity: " + qty + "\nName:\nShipping address:\n");
   }
 
   /* Run before the theme's own (Shopify cart) handlers */
@@ -92,7 +92,7 @@
     var shown = 0;
     items.forEach(function (li) {
       var title = (li.querySelector(".card__heading") || li).textContent.trim();
-      var hit = q && window.__searchMatches({ title: title, text: "leather handbag bag nappa cowhide preorder" }, q);
+      var hit = q && window.__searchMatches({ title: title, text: "inzio leather handbag bag nappa cowhide preorder" }, q);
       li.style.display = hit ? "" : "none";
       if (hit) shown++;
     });

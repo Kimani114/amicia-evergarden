@@ -26,7 +26,7 @@ To change wording on a page, edit that page's HTML file. The header and footer a
 ## 1. Turn on checkout (Stripe Payment Links)
 
 1. Sign up at stripe.com and finish account activation (bank details for payouts).
-2. **Product catalog → Add product**: create "The Inzio In Black" and "The Inzio In Griege", $650.00, one-time.
+2. **Product catalog → Add product**: create "The Inizio In Black" and "The Inizio In Griege", $650.00, one-time.
 3. **Payment Links → New** for each product:
    - Turn on **Collect customers' addresses → Shipping**, choosing the countries you ship to.
    - Turn on **Let customers adjust quantity**. Payment Links can't receive the quantity picked on the product page, so customers set it again on the Stripe page.
